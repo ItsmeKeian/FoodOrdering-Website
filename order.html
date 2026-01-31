@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery Website</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- Fontawesome CSS -->
+    <link rel="stylesheet" href="css/font-awesome/css/font-awesome.css">
+    <!-- Hover CSS -->
+    <link rel="stylesheet" href="css/hover-min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Section Start -->
+    <header class="navbar">
+        <nav id="site-top-nav" class="navbar-menu navbar-fixed-top">
+            <div class="container">
+                <!-- logo -->
+                <div class="logo">
+                    <a href="index.html" title="Logo">
+                        <img src="img/logo.png" alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+                <!-- Main Menu -->
+                <div class="menu text-right">
+                    <ul>
+                        <li><a class="hvr-underline-from-center" href="index.html">Home</a></li>
+                        <li><a class="hvr-underline-from-center" href="categories.html">Categories</a></li>
+                        <li><a class="hvr-underline-from-center" href="foods.html">Foods</a></li>
+                        <li><a class="hvr-underline-from-center" href="order.html">Order</a></li>
+                        <li><a class="hvr-underline-from-center" href="contact.html">Contact</a></li>
+                        <li><a class="hvr-underline-from-center" href="login.html">Login</a></li>
+                        <li>
+                           
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Navigation Section End -->
+
+    <!-- Food Order Section Start -->
+    <section class="order">
+  <div class="container">
+    <h2 class="text-center">Fill this form to confirm your order.</h2>
+    <table class="tbl-full" border="0">
+      <thead>
+        <tr>
+          <th>S.N.</th>
+          <th>Food</th>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cart-table-body">
+        <!-- JavaScript will populate this -->
+      </tbody>
+      <tfoot>
+        <tr>
+          <th colspan="5">Total</th>
+          <th id="grand-total">₱0.00</th>
+          <th></th>
+        </tr>
+      </tfoot>
+    </table>
+
+    <form class="form" id="order-form">
+      <fieldset>
+        <legend>Delivery Details</legend>
+        <p class="label">Full Name</p>
+        <input id="fullname" type="text" placeholder="Enter your name..." required />
+
+        <p class="label">Phone Number</p>
+        <input id="phonenumber" type="text" placeholder="Enter your phone..." required />
+
+        <p class="label">Email</p>
+        <input id="email" type="email" placeholder="Enter your email..." required />
+
+        <p class="label">Address</p>
+        <input id="address" type="text" placeholder="Enter your address..." required />
+
+        <button id="save" type="submit" class="btn-primary">Confirm Order</button>
+      </fieldset>
+    </form>
+  </div>
+</section>
+    <!-- Food Order Section End -->
+
+    <!-- Footer Section Start -->
+    <section class="footer">
+        <div class="container">
+            <div class="grid-3">
+                <div class="text-center">
+                    <h3>About Us</h3><br>
+                    <p>Welcome to Marketing Mobile Food Ordering, a web-based platform designed to revolutionize how customers order food from school canteens and local carinderias.
+                                        Our mission is to bring digital convenience to small food businesses by providing them with an easy-to-use 
+                                        online ordering website. We aim to support local vendors in reaching more customers, improving service efficiency, 
+                                        and reducing long queues — especially in busy school environments.</p>
+                </div>
+                <div class="texr-center">
+                    <h3>Site Map</h3><br>
+                    <div class="site-links">
+                        <a href="categories.html">Categories</a>
+                        <a href="foods.html">Foods</a>
+                        <a href="order.html">Order</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="login.html">Login</a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h3>Social Links</h3><br>
+                    <div class="social">
+                        <ul>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/facebook-new.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/fluency/48/null/instagram-new.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/twitter--v1.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/linkedin-circled--v1.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/youtube-play.png"/></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Section End -->
+
+    <!-- Copyright Section start -->
+    <section class="copyright">
+        <div class="container text-center">
+            <p>All rights reserved. Design By <a href="#">Marketing Mobile Food</a></p>
+        </div>
+        <a id="back-to-top" class="btn-primary">
+            <i class="fa fa-angle-double-up"></i>
+        </a>
+    </section>
+    <!-- Copyright Section End -->
+
+    <!-- JQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <!-- Jquery UI -->
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/custom.js"></script>
+    
+    <script>
+
+        function loadCart2() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const tbody = document.getElementById('cart-table-body');
+    if (!tbody) return;
+
+    tbody.innerHTML = '';
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        const itemTotal = item.price * item.qty;
+        total += itemTotal;
+
+        const row = document.createElement('tr');
+        row.innerHTML = `
+            <td>${index + 1}</td>
+            <td><img src="${item.img}" style="width: 60px; height: 60px;" alt="${item.name}"></td>
+            <td>${item.name}</td>
+            <td>₱ ${item.price.toFixed(2)}</td>
+            <td>${item.qty}</td>
+            <td>₱ ${(itemTotal).toFixed(2)}</td>
+            <td><a href="#" class="btn-delete" onclick="deleteItem(${index})">&times;</a></td>
+        `;
+        tbody.appendChild(row);
+    });
+
+    const grandTotal = document.getElementById('grand-total');
+    if (grandTotal) {
+        grandTotal.innerText = `₱ ${total.toFixed(2)}`;
+    }
+}
+
+
+
+
+
+function loadCart() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const tbody = document.getElementById('cart-table-body');
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        const itemTotal = item.price * item.qty;
+        total += itemTotal;
+
+        const row = document.createElement('tr');
+        row.innerHTML = `
+            <td>${index + 1}</td>
+            <td><img src="${item.img}" style="width: 60px; height: 60px;" alt="${item.name}"></td>
+            <td>${item.name}</td>
+            <td>₱ ${item.price.toFixed(2)}</td>
+            <td>${item.qty}</td>
+            <td>₱ ${(itemTotal).toFixed(2)}</td>
+            <td><a href="#" class="btn-delete" onclick="deleteItem(${index})">&times;</a></td>
+        `;
+        tbody.appendChild(row);
+    });
+
+    document.getElementById('grand-total').innerText = `₱ ${total.toFixed(2)}`;
+}
+
+function deleteItem(index) {
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    cart.splice(index, 1);
+    localStorage.setItem('cart', JSON.stringify(cart));
+    location.reload(); // refresh page to update UI
+}
+
+window.onload = loadCart;
+
+
+  $("#save").click(function (event) {
+    event.preventDefault();
+
+    const fullName = $("#fullname").val().trim();
+    const phone = $("#phonenumber").val().trim();
+    const email = $("#email").val().trim();
+    const address = $("#address").val().trim();
+
+    const rows = $("#cart-table-body tr");
+    const items = [];
+
+    rows.each(function () {
+        const $cells = $(this).find("td");
+        const sn = $cells.eq(0).text().trim();
+        const foodImg = $cells.eq(1).find("img").attr("src");
+        const name = $cells.eq(2).text().trim();
+        const price = $cells.eq(3).text().replace("₱", "").trim();
+        const qty = $cells.eq(4).text().trim();
+        const total = $cells.eq(5).text().replace("₱", "").trim();
+
+        items.push({ sn, foodImg, name, price, qty, total });
+    });
+
+    const formData = new FormData();
+    formData.append("fullname", fullName);
+    formData.append("phone", phone);
+    formData.append("email", email);
+    formData.append("address", address);
+    formData.append("items", JSON.stringify(items));
+
+    if (fullName && phone && email && address && items.length > 0) {
+        $.ajax({
+            type: "POST",
+            url: "save_order.php",
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: function (response) {
+                try {
+                    const result = JSON.parse(response);
+                    if (result.status == 1) {
+                        alert("Order saved successfully!");
+
+                        // Clear the form inputs
+                        $("#order-form")[0].reset();
+
+                        // Clear the cart table
+                        $("#cart-table-body").empty();
+
+                        // Reset the grand total
+                        $("#grand-total").text("₱0.00");
+
+                        localStorage.removeItem('cart');
+
+                        // Optionally reload the page (uncomment below if needed)
+                        // location.reload();
+                    } else {
+                        alert("Failed to save order: " + result.message);
+                    }
+                } catch (e) {
+                    console.error("Unexpected server response:", response);
+                    alert("Unexpected response from server.");
+                }
+            },
+            error: function (xhr, status, error) {
+                alert("AJAX error: " + error);
+            }
+        });
+    } else {
+        alert("Please complete all fields and add at least one item.");
+    }
+});
+
+
+
+</script>
+
+</body>
+</html>

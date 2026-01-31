@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery Website</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- Fontawesome CSS -->
+    <link rel="stylesheet" href="css/font-awesome/css/font-awesome.css">
+    <!-- Hover CSS -->
+    <link rel="stylesheet" href="css/hover-min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Section Start -->
+    <header class="navbar">
+        <nav id="site-top-nav" class="navbar-menu navbar-fixed-top">
+            <div class="container">
+                <!-- logo -->
+                <div class="logo">
+                    <a href="index.html" title="Logo">
+                        <img src="img/logo.png" alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+                <!-- Main Menu -->
+                <div class="menu text-right">
+                    <ul>
+                        <li><a class="hvr-underline-from-center" href="index.html">Home</a></li>
+                        <li><a class="hvr-underline-from-center" href="categories.html">Categories</a></li>
+                        <li><a class="hvr-underline-from-center" href="foods.html">Foods</a></li>
+                        <li><a class="hvr-underline-from-center" href="order.html">Order</a></li>
+                        <li><a class="hvr-underline-from-center" href="contact.html">Contact</a></li>
+                        <li><a class="hvr-underline-from-center" href="login.html">Login</a></li>
+                        <li>
+                             <a id="shopping-cart" class="shopping-cart">
+                                <i class="fa fa-cart-arrow-down"></i>
+                                <span class="badge">4</span>
+                            </a>
+                            <div id="cart-content" class="cart-content">
+                                <h3 class="text-center">Food Cart</h3>
+                                 <table class="tbl-full" border="0">
+    <thead>
+        <tr>
+            <th>S.N.</th>
+            <th>Food</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Total</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="cart-table-body">
+        <!-- JavaScript will populate this -->
+    </tbody>
+    <tfoot>
+        <tr>
+            <th colspan="5">Total</th>
+            <th id="grand-total">$0.00</th>
+            <th></th>
+        </tr>
+    </tfoot>
+</table>
+                                <a href="order.html" class="btn-primary">Confirm Order</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Navigation Section End -->
+
+    <!-- Category Section Start -->
+    <section class="categories">
+         <div class="container">
+            <h2 class="text-center">Explore Foods</h2>
+            <div class="heading-border"></div>
+
+            <div class="grid-3">
+                <a href="">
+                    <div class="float-container">
+                        <img src="adobo.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Adobo</h3>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="float-container">
+                        <img src="menudo.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Menudo</h3>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="float-container">
+                        <img src="beefsteak.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Beef Steak</h3>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="float-container">
+                        <img src="sinigang.png" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Sinigang</h3>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="float-container">
+                        <img src="tocino.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Tocino</h3>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="float-container">
+                        <img src="kinilaw-isda.jpg" class="img-responsive" alt="">
+                        <h3 class="float-text text-white">Kinilaw</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Category Section End -->
+
+    <!-- Footer Section Start -->
+    <section class="footer">
+        <div class="container">
+            <div class="grid-3">
+                <div class="text-center">
+                    <h3>About Us</h3><br>
+                    <p>Welcome to Marketing Mobile Food Ordering, a web-based platform designed to revolutionize how customers order food from school canteens and local carinderias.
+                                        Our mission is to bring digital convenience to small food businesses by providing them with an easy-to-use 
+                                        online ordering website. We aim to support local vendors in reaching more customers, improving service efficiency, 
+                                        and reducing long queues — especially in busy school environments.</p>
+                </div>
+                <div class="texr-center">
+                    <h3>Site Map</h3><br>
+                    <div class="site-links">
+                        <a href="categories.html">Categories</a>
+                        <a href="foods.html">Foods</a>
+                        <a href="order.html">Order</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="login.html">Login</a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h3>Social Links</h3><br>
+                    <div class="social">
+                        <ul>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/facebook-new.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/fluency/48/null/instagram-new.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/twitter--v1.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/linkedin-circled--v1.png"/></a></li>
+                            <li><a href="#"><img src="https://img.icons8.com/color/48/null/youtube-play.png"/></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Section End -->
+
+    <!-- Copyright Section start -->
+    <section class="copyright">
+        <div class="container text-center">
+            <p>All rights reserved. Design By <a href="#">Marketing Mobile Food</a></p>
+        </div>
+        <a id="back-to-top" class="btn-primary">
+            <i class="fa fa-angle-double-up"></i>
+        </a>
+    </section>
+    <!-- Copyright Section End -->
+
+    <!-- JQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <!-- Jquery UI -->
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.js"></script>
+    <!-- Custom JS -->
+    <script src="js/custom.js"></script>
+    <script>
+
+   
+
+
+
+
+
+window.onload = function () {
+    attachAddToCartHandlers(); // Bind once
+    loadCart();                // Load saved cart
+    updateBadge();             // Update cart icon
+};
+
+// Attach event listener to all food item forms
+function attachAddToCartHandlers() {
+    document.querySelectorAll('form[data-id]').forEach((form) => {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault(); // prevent page reload
+
+            const foodBox = form.closest('.food-menu-box');
+            const id = form.dataset.id; // Unique ID per food item
+            const name = foodBox.querySelector('h4').innerText.trim();
+            const price = parseFloat(foodBox.querySelector('.food-price').innerText);
+            const img = foodBox.querySelector('img').getAttribute('src');
+            const qty = parseInt(foodBox.querySelector('input[type="number"]').value);
+
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+            // Check if item already exists
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += qty; // Add quantity if exists
+            } else {
+                cart.push({ id, name, price, qty, img }); // Else, new item
+            }
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+            loadCart();
+            updateBadge();
+        });
+    });
+}
+
+// Display cart contents in table
+function loadCart() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const tbody = document.getElementById('cart-table-body');
+    if (!tbody) return;
+
+    tbody.innerHTML = '';
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        const itemTotal = item.price * item.qty;
+        total += itemTotal;
+
+        const row = document.createElement('tr');
+        row.innerHTML = `
+            <td>${index + 1}</td>
+            <td><img src="${item.img}" style="width: 60px; height: 60px;" alt="${item.name}"></td>
+            <td>${item.name}</td>
+            <td>₱ ${item.price.toFixed(2)}</td>
+            <td>${item.qty}</td>
+            <td>₱ ${(itemTotal).toFixed(2)}</td>
+            <td><a href="#" class="btn-delete" onclick="deleteItem(${index})">&times;</a></td>
+        `;
+        tbody.appendChild(row);
+    });
+
+    const grandTotal = document.getElementById('grand-total');
+    if (grandTotal) {
+        grandTotal.innerText = `₱ ${total.toFixed(2)}`;
+    }
+}
+
+// Update cart icon badge count
+function updateBadge() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const badge = document.querySelector('#shopping-cart .badge');
+    if (badge) {
+        const count = cart.reduce((sum, item) => sum + item.qty, 0);
+        badge.innerText = count;
+    }
+}
+
+// Remove item from cart
+function deleteItem(index) {
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    cart.splice(index, 1);
+    localStorage.setItem('cart', JSON.stringify(cart));
+    loadCart();
+    updateBadge();
+}
+</script>
+</body>
+</html>

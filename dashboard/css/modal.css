@@ -1,0 +1,129 @@
+/* Custom Modal Styles */
+.custom-modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    background-color: rgba(0, 0, 0, 0.4); /* Black with opacity */
+    padding-top: 60px;
+}
+
+.custom-modal-content {
+    background-color: #fff;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+    margin-top: 30px;
+}
+
+.custom-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.custom-modal-header h5 {
+    margin: 0;
+}
+
+.custom-modal-close {
+    font-size: 30px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.custom-modal-close:hover,
+.custom-modal-close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.custom-modal-body {
+    padding-top: 10px;
+}
+
+/* Add a fade-in effect for the modal */
+.custom-modal.show {
+    display: block;
+    animation: fadeIn 0.3s;
+}
+
+/* Custom modal for updateModal2 */
+#viewModal .custom-modal-content {
+    
+    width: 80%; /* Adjust the width to your liking */
+    max-width: 1300px; /* Set a max-width to prevent it from becoming too wide */
+    height: auto; /* Adjust the height automatically to fit content */
+    max-height: 100vh; /* Restrict the max-height to 90% of the viewport height */
+    padding: 20px; /* Adjust the padding inside the modal content */
+}
+
+/* Center the content properly if needed */
+#viewModal .custom-modal-content {
+    margin-top: 20px;
+    position: relative;
+    
+    box-sizing: border-box;
+}
+
+/* Optional: Style the body of the modal to fit the content */
+#viewModal .custom-modal-body {
+    padding: 15px; /* Adjust padding to control spacing within the modal */
+    overflow-y: auto; /* Allow scrolling if content overflows */
+}
+
+
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+@media print {
+    /* Hide buttons, headers, or any elements you don't want to show on the printed page */
+    button, .custom-modal-close {
+        display: none;
+    }
+
+    /* Optional: Style the modal content for a cleaner print layout */
+    .custom-modal-content {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .my-table {
+        width: 100%;
+        border: 1px solid #000;
+        border-collapse: collapse;
+    }
+
+    .my-table th, .my-table td {
+        border: 1px solid #000;
+        padding: 8px;
+        text-align: left;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+}
+
+
+

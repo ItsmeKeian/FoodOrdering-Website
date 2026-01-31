@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en" class="fixed left-sidebar-top">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Food Ordering System</title>
+    <link rel="apple-touch-icon" sizes="120x120" href="favicon/apple-icon-120x120.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <!--load progress bar-->
+    <script src="vendor/pace/pace.min.js"></script>
+    <link href="vendor/pace/pace-theme-minimal.css" rel="stylesheet" />
+
+    <!--BASIC css-->
+    <!-- ========================================================= -->
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.css">
+    <link rel="stylesheet" href="vendor/animate.css/animate.css">
+    <!--SECTION css-->
+    <!-- ========================================================= -->
+    <!--Notification msj-->
+    <link rel="stylesheet" href="vendor/toastr/toastr.min.css">
+    <!--Magnific popup-->
+    <link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.css">
+    <!--TEMPLATE css-->
+    <!-- ========================================================= -->
+    <link rel="stylesheet" href="stylesheets/css/style.css">
+
+
+</head>
+
+<body>
+    <div class="wrap">
+        <!-- page HEADER -->
+        <!-- ========================================================= -->
+        <div class="page-header">
+            <!-- LEFTSIDE header -->
+            <div class="leftside-header">
+                <div class="logo">
+                    <a href="" class="on-click">
+                        <img alt="logo" style="margin-left: -20px; margin-top: -50px;" src="" />
+                    </a>
+                </div>
+                <div id="menu-toggle" class="visible-xs toggle-left-sidebar" data-toggle-class="left-sidebar-open" data-target="html">
+                    <i class="fa fa-bars" aria-label="Toggle sidebar"></i>
+                </div>
+            </div>
+            <!-- RIGHTSIDE header -->
+            <div class="rightside-header">
+                <div class="header-middle"></div>
+                <!--SEARCH HEADERBOX-->
+                
+                <!--NOCITE HEADERBOX-->
+               
+                <!--USER HEADERBOX -->
+                <div class="header-section" id="user-headerbox">
+                    <div class="user-header-wrap">
+                        <div class="user-photo">
+                            
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Admin</span>
+                            <span class="user-profile">Admin</span>
+                        </div>
+                        <i class="fa fa-plus icon-open" aria-hidden="true"></i>
+                        <i class="fa fa-minus icon-close" aria-hidden="true"></i>
+                    </div>
+                    <div class="user-options dropdown-box">
+                        <div class="drop-content basic">
+                            <ul>
+                                <li> <a href=""><i class="fa fa-user" aria-hidden="true"></i> Profile</a></li>
+                                <li> <a href=""><i class="fa fa-lock" aria-hidden="true"></i> Lock Screen</a></li>
+                                <li><a href=""><i class="fa fa-cog" aria-hidden="true"></i> Configurations</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-separator"></div>
+                <!--Log out -->
+                <div class="header-section">
+                    <a href="../index.html" data-toggle="tooltip" data-placement="left" title="Logout"><i class="fa fa-sign-out log-out" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+        <!-- page BODY -->
+        <!-- ========================================================= -->
+        <div class="page-body">
+            <!-- LEFT SIDEBAR -->
+            <!-- ========================================================= -->
+            <div class="left-sidebar">
+                <!-- left sidebar HEADER -->
+                <div class="left-sidebar-header">
+                    <div class="left-sidebar-title">Navigation</div>
+                    <div class="left-sidebar-toggle c-hamburger c-hamburger--htla hidden-xs" data-toggle-class="left-sidebar-collapsed" data-target="html">
+                        <span></span>
+                    </div>
+                </div>
+                <!-- NAVIGATION -->
+                <!-- ========================================================= -->
+                <div id="left-nav" class="nano">
+                    <div class="nano-content">
+                        <nav>
+                            <ul class="nav nav-left-lines" id="main-nav">
+                                <!--HOME-->
+                                <li class="active-item"><a href="dashboard.html"><i class="fa fa-home" aria-hidden="true"></i><span>Dashboard</span></a></li>
+                                
+                               
+                                <!--UI ELEMENTENTS-->
+                                <li class="has-child-item close-item">
+                                    <a href="adminorders.html"><i class="fa fa-cubes" aria-hidden="true"></i><span>Orders</span></a>
+                                    
+                                </li>
+                                <!--CHARTS-->
+                                
+
+                                
+
+                                <!--FORMS-->
+                                
+                                <!--WIDGETS-->
+                                
+                                <!--HELPERS-->
+                                
+                                <!--MENU LEVELS-->
+                                
+                        </nav>
+                    </div>
+                </div>
+            </div>
+            <!-- CONTENT -->
+            <!-- ========================================================= -->
+            <div class="content">
+                <!-- content HEADER -->
+                <!-- ========================================================= -->
+                <div class="content-header">
+                    <!-- leftside content header -->
+                    <div class="leftside-content-header">
+                        <ul class="breadcrumbs">
+                            <li><i class="fa fa-home" aria-hidden="true"></i><a href="#">Dashboard</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= -->
+              <div class="animated fadeInRight">
+                <!--WIDGET BOX STYLE 1-->
+                <h4 class="section-subtitle"><b>DASHBOARD</b> </h4>
+                <div class="row">
+                    <!--BOX Style 1-->
+                    <div class="col-sm-7 col-md-10 col-lg-3">
+                        <div class="panel widgetbox wbox-1 bg-darker-1">
+                            <a href="#">
+                                <div class="panel-content">
+                                    <h6 style=" font-size: 25px;" class="title color-w"><i class="fa fa-globe"></i>No. of Orders</h6>
+                                    <br>
+                                  <span><h2 class="title color-w" id="a1">0</h2>
+                                        </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-7 col-md-10 col-lg-3">
+                        <div class="panel widgetbox wbox-1 bg-darker-1">
+                            <a href="#">
+                                <div class="panel-content">
+                                    <h6 style=" font-size: 25px;" class="title color-w"><i class="fa fa-globe"></i>Total Income</h6>
+                                    <br>
+                                  <span><h2 class="title color-w" id="a2">0</h2>
+                                        </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                
+
+
+
+    
+                <br><br>
+                <br><br>
+                <br><br>
+                <br><br>
+               
+              
+ 
+                                  
+                                  <center><h2><label>Total Orders</label></h2></center>
+<div class="row">
+    <div class="col-sm-12">
+        <div class="panel">
+            <div class="panel-content">
+                <form class="">
+                    <div class="row pt-md">
+                        <div class="form-group col-sm-12 col-lg-12">
+                            <span class="input-with-icon">
+                                <input type="search" class="form-control" id="tosearch" placeholder="Search Firstname">
+                                <i class="fa fa-search"></i>
+
+                            </span>
+                        </div>
+                       
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div style="overflow: auto; max-height: 550px; width: 100%;">
+    <div class="table-responsive">
+        <table id="allrecords" class="table table-bordered table-striped text-nowrap">
+            <thead class="thead-light">
+                <tr>
+                    <th>Food Name</th>
+                    <th>Price</th>
+                    <th>QTY</th>
+                    <th>Total Price</th>
+                    <th>Full Name</th>
+                    <th>Phone No.</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                </tr>
+            </thead>
+            <tbody class="customtable">
+                <!-- Data will be inserted dynamically -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+                 
+                                     
+                                      
+                                 
+
+                     
+                <div class="row animated fadeInUp">
+                    <div class="col-sm-12 col-lg-9">
+                        <div class="row">
+                            <!-- =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= -->
+                            <!--WIDGETBOX-->
+                          
+                            <!-- =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= -->
+                            <!--AREA CHART-->
+                          
+
+                        <div class="row">
+                            <!-- =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= -->
+                          
+
+                        <div class="row">
+                            <!-- =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= -->
+                            <!--PIE CHART-->
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--scroll to top-->
+            <a href="#" class="scroll-to-top"><i class="fa fa-angle-double-up"></i></a>
+        </div>
+    </div>
+    <!--BASIC scripts-->
+    <!-- ========================================================= -->
+    <script src="vendor/jquery/jquery-1.12.3.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+    <script src="vendor/nano-scroller/nano-scroller.js"></script>
+    <!--TEMPLATE scripts-->
+    <!-- ========================================================= -->
+    <script src="javascripts/template-script.min.js"></script>
+    <script src="javascripts/template-init.min.js"></script>
+    <!-- SECTION script and examples-->
+    <!-- ========================================================= -->
+    <!--Notification msj-->
+    <script src="vendor/toastr/toastr.min.js"></script>
+    <!--morris chart-->
+    <script src="vendor/chart-js/chart.min.js"></script>
+    <!--Gallery with Magnific popup-->
+    <script src="vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+    <!--Examples-->
+    <script src="javascripts/examples/dashboard.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+
+        
+$("#tosearch").on("input", function(){
+                            var a = $("#tosearch").val();
+                           
+                          
+                           filtersupplydata(a);
+          
+                                }); 
+                             
+
+
+
+             function filtersupplydata(a){
+
+
+                        $("#allrecords").find("tr.re-list").remove();
+                        $.ajax({
+                          type: "POST",
+                          url: "../php/filterrec.php",
+                          dataType: "json",
+                          data: {
+
+                            a:a,
+                          },
+                          success: function(result){
+                            if(typeof(result.status) === 'undefined')
+                               $.each(result, function(val, client) {
+                                $("#allrecords tr:last").after("<tr class='re-list'>" + 
+                                
+                            "<td>" + client.item_name + "</td>" +
+                            "<td>" + client.price + "</td>" +
+                            "<td>" + client.quantity + "</td>" +
+                            "<td>" + client.total + "</td>" +
+                            "<td>" + client.fullname + "</td>" +
+                            "<td>" + client.phone + "</td>" +
+                            "<td>" + client.email + "</td>" +
+                            "<td>" + client.address + "</td>" +
+                            "</tr>"
+                                );
+
+
+
+
+
+                              });
+                              var rows = $('#allrecords').find('tr').length;
+                              if(rows == 1)
+                                $("#allrecords tr:last").after("<tr class='re-list'><td colspan='2'>No record to display.</td></tr>");
+                      
+                          }
+
+                        });
+    }
+
+
+
+
+
+
+
+      $(function () {
+    function loadClientData() {
+        $("#allrecords").find("tr.re-list").remove(); // Remove any existing records
+
+        $.ajax({
+            type: "POST",
+            url: "../retrecords.php",  
+            dataType: "json",  
+            success: function(result) {
+                if (result.status === 0) {
+                    // If no records found, display a message
+                    $("#allrecords tbody").append("<tr class='re-list'><td colspan='9' class='text-center'>" + result.message + "</td></tr>");
+                } else {
+                    // Loop through the result and append the data to the table
+                    $.each(result, function(index, client) {
+                        $("#allrecords tbody").append(
+                            "<tr class='re-list'>" +
+                           
+                            "<td>" + client.item_name + "</td>" +
+                            "<td>" + client.price + "</td>" +
+                            "<td>" + client.quantity + "</td>" +
+                            "<td>" + client.total + "</td>" +
+                            "<td>" + client.fullname + "</td>" +
+                            "<td>" + client.phone + "</td>" +
+                            "<td>" + client.email + "</td>" +
+                            "<td>" + client.address + "</td>" +
+                            "</tr>"
+                        );
+                    });
+                }
+            },
+            error: function(xhr, status, error) {
+                // Log any AJAX errors
+                console.error("AJAX Error: " + error);
+                $("#allrecords tbody").append("<tr class='re-list'><td colspan='9' class='text-center'>An error occurred while fetching the data.</td></tr>");
+            }
+        });
+    }
+
+    // Call the loadClientData function on page load
+    loadClientData();
+});
+
+
+
+
+        function counta() {
+    var type = "Total";
+
+    $.ajax({
+        type: "POST",
+        url: "../count.php",
+        dataType: "json",
+        data: {
+            type: type
+        },
+        success: function(result) {
+            var _res = result;
+            if (_res.status == 1) {
+                $("#a1").text(_res.unid);
+            }
+        }
+    });
+}
+
+
+$(window).on("load", function() {
+    counta();
+    
+});
+
+
+function countb() {
+    var type = "Total";
+
+    $.ajax({
+        type: "POST",
+        url: "../count.php",
+        dataType: "json",
+        data: {
+            type: type
+        },
+        success: function(result) {
+            if (result.status == 1) {
+                $("#a2").text(result.income ? "₱" + parseFloat(result.income).toFixed(2) : "₱0.00");
+            } else {
+                $("#a2").text("₱0.00");
+            }
+        },
+        error: function() {
+            $("#a2").text("₱0.00");
+        }
+    });
+}
+
+$(window).on("load", function () {
+    countb();
+});
+
+    </script>
+</body>
+
+</html>

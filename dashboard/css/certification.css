@@ -1,0 +1,68 @@
+
+.par_right {
+    text-align: left;
+    float: right;
+    margin-right: 80px;
+    font-size: 15px;
+    font: 
+}
+.par_left {
+    text-align: left;
+    float: left;
+    margin-left: 80px;
+    font-size: 50px;
+    font-weight: bold;
+    color: #1E90FF;
+    margin-bottom: -10px;
+}
+
+.par_left2 {
+    text-align: left;
+    float: left;
+    margin-left: -220px;
+    font-size: 25px;
+    font-weight: bold;
+    color: #1E90FF;
+    margin-top: 48px;
+}
+.bold1 {
+    font-size: 18px;
+}
+
+.span1 {
+    font-weight: bold;
+}
+
+
+
+.my-table th {
+    width: 25%; /* Set each header to take up 25% of the table width */
+    text-align: center; /* Optional: Align text to the left */
+}
+
+.my-table td {
+    text-align: center; /* Optional: Align text to the left for table data */
+}
+
+
+.h3form{
+    font-size: 30px;
+    color: #1E90FF;
+    margin-bottom: -20px; 
+}
+
+.custom-card {
+    width: 800px; /* Set the width to 500px */
+    height: 500px; /* Set the height to 500px */
+    overflow: auto; /* Add this to handle overflow if content exceeds the height */
+    margin: 0 auto; /* Center the card horizontally */
+}
+
+#allrecords img {
+    width: 30px; /* Set the width of the image */
+    height: 30px; /* Set the height of the image */
+    border-radius: 50%; /* This will make the image circular */
+    object-fit: cover; /* This will ensure the image covers the circle without distortion */
+    position: center;
+}
+
